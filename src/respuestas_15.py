@@ -20,25 +20,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agent import StewardSession  # noqa: E402
 import auth  # noqa: E402
 from common import ROOT  # noqa: E402
+from run_preguntas import Q_  # noqa: E402
 
-PREGUNTAS = [
-    "¿Quién es el dueño del dato del saldo de cierre de mes de las cuentas y quién es el steward responsable?",
-    "¿Qué campos de la información de clientes son datos personales y cómo están clasificados?",
-    "¿De dónde viene el dominio del producto y cuál de las dos fuentes debo considerar la oficial?",
-    "¿Quién es responsable de que la sucursal y el promotor del cliente estén informados?",
-    "¿Qué clasificación tienen los importes de las transacciones y quién puede acceder a ellos?",
-    "¿Cuál es el saldo total de cada producto al cierre de junio de 2026?",
-    "¿Cuánto creció en promedio el saldo de las tarjetas de crédito de enero a febrero?",
-    "Para un cliente en particular, ¿cómo se compone el saldo de su tarjeta de crédito en marzo: saldo inicial, compras, disposiciones, pagos y saldo final?",
-    "¿Qué segmento de clientes concentra el mayor saldo en cheques al cierre de junio?",
-    "¿Cuánto dinero se movió en retiros y depósitos en mayo, producto por producto?",
-    "¿Cuánto tiempo debemos conservar los saldos y las transacciones, según la política?",
-    "¿En cuánto tiempo debo escalar un hallazgo de calidad de severidad alta y a quién?",
-    "¿Qué dice la política sobre cómo corregir que el dominio de los saldos no coincida con el catálogo de productos?",
-    "¿Cuáles son las seis dimensiones de calidad de datos del marco de gobierno del Reino Unido y a cuál pertenece que un saldo no pueda ser negativo?",
-    "¿Cuántos días después del cierre de mes deben estar disponibles los saldos mensuales?",
-]
-TIPOS = ["Gobernanza"] * 5 + ["Analítica"] * 5 + ["Documentos"] * 5
+PREGUNTAS = [q.question for q in Q_]  # mismas 15 preguntas que run_preguntas.py
+TIPOS = [q.group for q in Q_]
 
 
 def aviso(exc: Exception | None, out: dict | None) -> str:

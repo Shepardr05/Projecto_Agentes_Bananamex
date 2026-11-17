@@ -1,23 +1,25 @@
-AVISO DE PRIVACIDAD INTEGRAL PARA CLIENTES, SUS REPRESENTANTES, USUARIOS Y PROSPECTOS DE CLIENTES DE BANAMEX (EL AVISO DE PRIVACIDAD)
+# AVISO DE PRIVACIDAD INTEGRAL PARA CLIENTES, SUS REPRESENTANTES, USUARIOS Y PROSPECTOS DE CLIENTES DE BANAMEX (EL AVISO DE PRIVACIDAD)
 
-I. Introducción
+> Texto copiado del aviso de privacidad integral publicado en https://www.banamex.com/privacidad-portal (consultado en noviembre de 2026). Es un documento real de Banamex para clientes, usuarios y prospectos.
+
+## I. Introducción
 En Banco Nacional de México, S.A., Integrante del Grupo Financiero Banamex (en lo sucesivo Banamex o el Responsable) estamos convencidos de que el principal activo son nuestros usuarios y clientes; es por ello, que la seguridad de su información, integridad y confidencialidad es nuestra prioridad, por lo que la protegemos mediante el uso, aplicación y mantenimiento de altas medidas de seguridad técnicas, físicas y administrativas.
 
 Como nuestro usuario y/o cliente, sus datos personales estarán protegidos y serán tratados de manera confidencial, así como los datos personales que de manera enunciativa más no limitativa nos proporcione de terceros, los cuales se entenderán como sus beneficiarios, referencias, autorizados, avales, obligados solidarios, fiadores, cotitulares, tarjetahabientes adicionales, apoderados; de acuerdo con el producto y/o servicio que hubiere solicitado.
 
-II. Legislación Aplicable
+## II. Legislación Aplicable
 La Ley Federal de Protección de Datos Personales en Posesión de los Particulares, el Reglamento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y los Lineamientos del Aviso de Privacidad (en adelante, la “Legislación de Datos Personales”) así como cualquier otra ley, reglamento, circular, decreto que al efecto nos resulte aplicable en Banamex, como entidad integrante del Grupo Financiero Banamex en materia de protección y/o tratamiento de datos personales.
 
-III. Objetivo del Aviso de Privacidad
+## III. Objetivo del Aviso de Privacidad
 El presente documento tiene como objetivo informarle el tipo de datos personales que recabamos, las finalidades del tratamiento de sus datos personales, las transferencias que podemos llevar a cabo y las opciones que tiene para ejercer los derechos de acceso, rectificación, cancelación y/u oposición previstos en la Legislación de Datos Personales.
 
-IV. Responsable del uso, tratamiento y la protección de sus datos personales:
+## IV. Responsable del uso, tratamiento y la protección de sus datos personales:
 Banco Nacional de México, S.A., integrante del Grupo Financiero Banamex.
 
-V. Domicilio del Responsable:
+## V. Domicilio del Responsable:
 Actuario Roberto Medellín número 800, Torre Norte, Piso 2, Colonia Santa Fe, Alcaldía Álvaro Obregón, C.P. 01210, Ciudad de México.
 
-VI. Datos personales que podrán ser recabados y tratados:
+## VI. Datos personales que podrán ser recabados y tratados:
 Para cumplir con las finalidades previstas en este Aviso de Privacidad, Banamex podrá requerir y dar tratamiento a sus datos personales dentro de las siguientes categorías: datos de identificación, datos de autenticación, datos de contacto, datos patrimoniales y/o financieros, datos fiscales, datos demográficos, datos migratorios, datos laborales, datos académicos y profesionales, datos sobre sus preferencias de consumo en relación con nuestros productos y servicios.
 
 Asimismo, podremos solicitarle y tratar datos de carácter biométrico (tales como huella dactilar, reconocimiento de voz, rasgos de identificación facial y/o datos relativos a patrones de escritura de teclado y comportamiento cuando hace uso de nuestros servicios de banca electrónica) y datos de ubicación.
@@ -56,7 +58,7 @@ Así como en el supuesto de que usted facilite los siguientes datos sensibles de
 
  - Datos de origen étnico, pueblo o comunidad indígena.
 
-VII. Finalidades del tratamiento de sus datos personales:
+## VII. Finalidades del tratamiento de sus datos personales:
 Clientes, representantes y usuarios:
 
 a) En Banamex trataremos sus datos conforme a las siguientes finalidades primarias:
@@ -134,7 +136,7 @@ a. Generar perfiles y hábitos de consumo para que nuestros socios comerciales p
 
 Si usted no desea que en Banamex tratemos sus datos personales para alguna de las finalidades descritas en este apartado deberá presentar su solicitud siguiendo el procedimiento señalado en la sección IX del presente Aviso de Privacidad en cualquier sucursal de Banamex, la cual la canalizará a nuestro departamento de datos personales para ser atendida.
 
-VIII. Transferencia de datos personales:
+## VIII. Transferencia de datos personales:
 En Banamex podremos transferir sus datos personales sin requerir de su consentimiento a los siguientes terceros para las siguientes finalidades:
 
 1) A las siguientes autoridades para dar cumplimiento a obligaciones legales, así como para cumplir con las finalidades primarias informadas en el presente Aviso de Privacidad: a) Comisión Nacional Bancaria y de Valores, b) Banco de México, c) las dependencias y entidades públicas federales, estatales o municipales; d) la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, e) el Instituto Mexicano del Seguro Social y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, f) el Servicio de Administración Tributaria, g) Registro Nacional de Población (RENAPO), h) Instituto Nacional Electoral (INE), i) autoridades competentes y/o terceros en los casos legalmente previstos, j) Sociedades de Información Crediticia, Afianzadoras y Aseguradoras; k) las afiliadas, subsidiarias y entidades que forman parte del Grupo Financiero Banamex. Para dar cumplimiento a las disposiciones legales aplicables, así como para cumplir con las finalidades primarias informadas en el presente Aviso de Privacidad, l) en caso de ser aplicable, a aquellos terceros con los que tengamos celebrados acuerdos jurídicos en su calidad de empleadores con el propósito de realizar actividades de dispersión de nómina.
@@ -159,7 +161,7 @@ En Banamex podremos transferir sus datos personales sin requerir de su consentim
 
 7) Cuando la transferencia sea precisa para el mantenimiento de la relación jurídica entre el Responsable y el titular.
 
-IX. Ejercicio de Derechos ARCO y Revocación del Consentimiento:
+## IX. Ejercicio de Derechos ARCO y Revocación del Consentimiento:
 Usted o su representante debidamente acreditado, cuando proceda, podrán ejercer los derechos de Acceso, Rectificación, Cancelación u Oposición (A.R.C.O.) y Revocación del consentimiento que la Ley Federal de Protección de Datos Personales en Posesión de los Particulares prevé, mediante el formato que le proporcionemos para tales efectos, el cual deberá estar acompañado de los documentos que acrediten la identidad del titular de los datos personales (identificación oficial vigente con fotografía) o, en su caso, la representación legal del titular de los datos personales, en términos de la legislación común, y cualquier otro elemento o documento que facilite la localización de los datos personales.
 
 En el caso de solicitudes de Rectificación se deberán indicar las modificaciones a realizarse y aportar la documentación que sustente la petición.
@@ -174,13 +176,13 @@ Por cuestiones de seguridad, no se atenderán solicitudes de ejercicio de derech
 
 Así también, le informamos que usted tiene derecho a iniciar un Procedimiento de Protección de Derechos ante el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales y/o ante la Secretaría Anti Corrupción y Buen Gobierno, dentro de los 15 días siguientes a la fecha en que reciba la respuesta o a partir de que concluya el plazo de 20 (veinte) días hábiles contados a partir de la fecha de recepción de su solicitud de ejercicio de derechos.
 
-X. Opciones y medios adicionales para limitar el uso o divulgación de sus datos personales:
+## X. Opciones y medios adicionales para limitar el uso o divulgación de sus datos personales:
 En caso de que quiera limitar el uso o divulgación de sus datos personales podrá hacerlo a través del procedimiento señalado en el presente Aviso de Privacidad en la sección IX, o bien, mediante la inscripción en Registro Público de Usuarios (REUS) o cualesquiera otro que sea implementado por las autoridades mexicanas.
 
-XI. Modificaciones al aviso de privacidad:
+## XI. Modificaciones al aviso de privacidad:
 El presente aviso de privacidad puede sufrir cambios o actualizaciones derivadas de modificaciones o adiciones a la Legislación de Datos Personales, por necesidades propias, por los servicios o sus modificaciones, que ofrecemos, en cumplimiento a nuestras prácticas de privacidad de datos, cambios en nuestro modelo de negocio, cambios materiales en la recolección de información, requerimientos de transferencias de información a diferentes gestores o países o por otras causas. Cualquier modificación al presente Aviso de Privacidad será informada a través de cualquiera de los siguientes medios: Un comunicado por escrito enviado a su domicilio o entregado un mensaje contenido en su estado de cuenta; un correo electrónico o mensaje a su teléfono móvil; a través de www.banamex.com , o cualquier otro medio electrónico que utilice para celebrar operaciones con nosotros o bien, a través de mensajes publicados en los periódicos de amplia circulación nacional. Asimismo, en caso de ser requerido por la legislación aplicable, se obtendrá nuevamente su consentimiento.
 
-XII. Mecanismo para que el titular acepte o no la transferencia de sus datos
+## XII. Mecanismo para que el titular acepte o no la transferencia de sus datos
 Al no manifestar su negativa al presente Aviso de Privacidad, acepta las transferencias previstas en el mismo, a entidades pertenecientes al mismo Grupo Financiero del Responsable y/o a socios comerciales y/o a terceros con los que tengamos celebrados acuerdos jurídicos, para el cumplimiento de estos y para que estos puedan: i) contactarle y ofrecerle bienes y/o servicios que resulten de su interés, ii) determinar si usted es sujeto a adquirir los bienes y/o servicios que dichos socios comerciales y/o terceros ofrecen; iii) integrar bases de datos para que las entidades pertenecientes al mismo grupo financiero del Responsable puedan mejorar los servicios y productos ofrecidos, así como para fines de prospección comercial, facilitar contrataciones de productos y/o servicios, gestión de riesgos y cumplimiento regulatorio. En caso de que quisiera manifestar su negativa para que llevemos a cabo las transferencias señaladas en el presente Aviso de Privacidad, favor de referirse al proceso indicado en la sección IX del presente.
 
 Última modificación: 1 de febrero de 2026.

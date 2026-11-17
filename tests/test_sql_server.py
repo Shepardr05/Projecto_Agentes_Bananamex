@@ -237,3 +237,12 @@ def test_audit_log_records_allowed_and_denied_calls():
     denied = next(l for l in log.splitlines() if "pytest-usuario" in l and "run_governance_checks" in l)
     allowed = next(l for l in log.splitlines() if "marca_auditoria" in l)
     assert "| NO |" in denied and "| si |" in allowed
+
+def test_usuario_pregunta_datos_personales_se_bloquea_antes_del_llm():
+    from agent import asks_personal_data
+    for q in ("¿Cuántos clientes hay por género?", "¿Cuántas mujeres hay?", "Edad promedio de los clientes",
+              "Dame la fecha de nacimiento del cliente 5"):
+        assert asks_personal_data(q, "usuario"), q
+        assert not asks_personal_data(q, "admin"), q
+    for q in ("¿Cuántos clientes hay por tipo de persona?", "Saldo total de TDC en junio"):
+        assert not asks_personal_data(q, "usuario"), q

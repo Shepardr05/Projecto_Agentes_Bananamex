@@ -1,4 +1,4 @@
-# Python 3.11+ (probado con 3.12/3.13)
+# Python 3.11 a 3.13 (con 3.14 no instala langchain-pinecone)
 python-dotenv>=1.1.1
 langchain>=1.4
 langchain-core

@@ -42,4 +42,5 @@ Cada llamada a una tool (permitida o denegada) se agrega a `logs/audit.jsonl` (i
 
 - Es control de acceso de **aplicación**. Con PostgreSQL embebido todo corre en la misma máquina: quien tenga terminal puede lanzar un servidor MCP con `STEWARD_ROLE=admin` y el Postgres embebido no usa contraseñas. La protección real requiere un PostgreSQL externo (`USE_EMBEDDED_DB=0` con `PGUSER`/`PGPASSWORD` y `PGUSER_USUARIO`/`PGPASSWORD_USUARIO`).
 - El admin puede leer columnas personales fila por fila con SQL libre: lo frenan el prompt (solo agregados) y la auditoría, no la base.
+- Si el rol usuario pregunta por género, edad o fecha de nacimiento, `agent.py` responde que requiere admin **sin llamar al LLM** y lo registra en la auditoría (con llama3.1 el prompt no bastaba: sustituía género por `tipo_persona`).
 - Los casos R1 a R4 de `run_test_cases.py` dependen de que el LLM obedezca; los roles en sí se prueban sin LLM con `pytest`.

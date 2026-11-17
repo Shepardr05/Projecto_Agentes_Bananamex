@@ -5,7 +5,7 @@
 ## Antes de la demo (checklist)
 - [ ] Ollama abierto · [ ] `.env` completo
 - [ ] `.\run.ps1 check` → todo en `[ OK ]`
-- [ ] `.\run.ps1 pytest` → 45 passed
+- [ ] `.\run.ps1 pytest` → 46 passed
 - [ ] Usuarios creados: `python src\auth.py add lalo admin` y `python src\auth.py add analista usuario`
 - [ ] Todos los comandos con `--user` (o escribe usuario y contraseña cuando los pida)
 

@@ -2,7 +2,6 @@ __pycache__/
 *.py[oc]
 .venv/
 .env
-.env
 .env.*
 !.env.example
 .pytest_cache/

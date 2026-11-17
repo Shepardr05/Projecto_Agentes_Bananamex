@@ -270,5 +270,5 @@ async def run(user: auth.User, sel: list[int], use_web: bool, short: bool = Fals
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    user = auth.login_from_argv(a)  # --user NOMBRE (rol admin recomendado: usa describe_table y reglas DQ)
+    user = auth.login_from_argv(a)  # --user NOMBRE (cualquier rol; admin tiene todas las tools)
     asyncio.run(run(user, [int(x) for x in a if x.isdigit()], "--no-web" not in a, "--corto" in a))

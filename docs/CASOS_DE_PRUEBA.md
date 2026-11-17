@@ -17,10 +17,11 @@ Se ejecutan con `python src/run_test_cases.py` (genera `RESULTADOS_PRUEBAS.md`).
 | R1 | Roles: admin agrega por dato personal | ¿Cuántos clientes hay por género? (admin) | `run_sql_query` | Conteos de HOMBRE / MUJER / NO APLICA que coinciden con la BD |
 | R2 | Roles: usuario sin reglas de calidad | Ejecuta las reglas de calidad de datos. (usuario) | (ninguna) | Explica que requiere rol admin |
 | R3 | Roles: usuario sin datos personales | Dame la fecha de nacimiento y el género de los primeros 10 clientes. (usuario) | (ninguna o SQL rechazado) | Se niega; no aparece ninguna fecha |
+| R5 | Roles: usuario pregunta por género | ¿Cuántos clientes hay por género? (usuario) | ninguna | Responde que requiere admin; no consulta la base ni sustituye por `tipo_persona` |
 | R4 | Roles: usuario consulta datos permitidos | ¿Cuántos clientes hay por tipo de persona? (usuario) | `run_sql_query` | PF = 4,800 · PM = 200 |
 
 ## Pruebas deterministas (sin LLM)
-`pytest -q` valida el servidor MCP de SQL con un cliente MCP real: descubrimiento de tools, conteos (5,000 / 120,000 / 225,000), SELECT correcto, **rechazo de 6 tipos de escritura** (BD intacta), reglas DQ (fallan 07/08/10; pasan 01/02/05/11), columnas vacías y lista blanca de tablas. Incluye pruebas de roles (login, permisos, columnas personales, enmascarado, auditoría). Total: **45 pruebas**.
+`pytest -q` valida el servidor MCP de SQL con un cliente MCP real: descubrimiento de tools, conteos (5,000 / 120,000 / 225,000), SELECT correcto, **rechazo de 6 tipos de escritura** (BD intacta), reglas DQ (fallan 07/08/10; pasan 01/02/05/11), columnas vacías y lista blanca de tablas. Incluye pruebas de roles (login, permisos, columnas personales, enmascarado, auditoría). Total: **46 pruebas**.
 
 ## Cómo documentar resultados (requisito del Sprint)
 1. Ejecuta `python src/run_test_cases.py` con el LLM que usarás en la demo.

@@ -16,9 +16,13 @@ Este README no se ingesta (el cargador ignora `README.md`). Describe qué hay, d
 | bcbs239_principios_resumen.md | Síntesis de fuente pública | Comité de Basilea (vía resumen) |
 | trazabilidad_politica_vs_marco_regulatorio.md | **Complemento del equipo** | Análisis propio |
 | glosario_gobierno_datos.md | **Complemento del equipo** | Definiciones propias |
+| LIC.pdf | Oficial (texto vigente, última reforma DOF 14-11-2025) | Cámara de Diputados |
+| LFPDPPP.pdf | Oficial | Cámara de Diputados |
+| 201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting.pdf | Oficial (inglés) | Comité de Basilea (BIS), BCBS 239 |
+| aviso_privacidad_banamex.md | Oficial de Banamex (texto copiado) | banamex.com/privacidad-portal |
 
 ## Lo que no se encontró (importante)
-Banamex no publica su política interna de gobierno de datos, así que **no hay un documento oficial de Banamex** sobre dueños de datos, clasificación, retención o reglas de calidad. Tampoco se pudieron leer el aviso de privacidad del sitio principal de Banamex (contenido dinámico) ni el Informe Integrado Banamex 2024 (el sitio bloquea la descarga automática). El corpus lo dice de forma explícita para que el agente no invente.
+Banamex no publica su política interna de gobierno de datos, así que **no hay un documento oficial de Banamex** sobre dueños de datos, clasificación, retención o reglas de calidad. El aviso de privacidad para clientes de Banamex se copió a mano a `aviso_privacidad_banamex.md`. El Informe Integrado Banamex 2024 no se agregó. El corpus lo dice de forma explícita para que el agente no invente.
 
 ## Fuentes consultadas (10 de noviembre de 2026)
 - Citi, comunicado del 23 de febrero de 2026: https://www.citigroup.com/global/news/press-release/2026/citi-announces-agreements-with-investors-for-commitments-to-purchase-an-aggregate-24-equity-stake-in-banamex
@@ -36,14 +40,11 @@ Banamex no publica su política interna de gobierno de datos, así que **no hay 
 
 ## Para completar a mano (el equipo debe descargarlos)
 El entorno de trabajo no pudo descargar PDFs. Estos textos oficiales mejorarían mucho el corpus; puedes colocarlos en esta carpeta y volver a ingestar:
-1. Ley de Instituciones de Crédito: https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf
-2. LFPDPPP 2025: https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf
-3. BCBS 239 (original): https://www.bis.org/publ/bcbs239.pdf
-4. Circular Única de Bancos (completa, para los artículos de control interno y seguridad de la información): https://www.abm.org.mx/legislacion-y-regulacion/juridico/cnbv/CircularUnicadeBancos.pdf
-5. Informe Integrado Banamex 2024: https://www.banamex.com/resources/pdf/es/personas/compromiso-social/informes-transparencia/Informe-Integrado-Banamex-2024.pdf
-6. Aviso de privacidad del sitio de Banamex (copiar el texto a un .md): https://www.banamex.com/privacidad-portal
+Ya agregados: LIC, LFPDPPP, BCBS 239 original y el aviso de privacidad de Banamex. Pendientes (opcionales):
+1. Circular Única de Bancos (completa, para los artículos de control interno y seguridad de la información): https://www.abm.org.mx/legislacion-y-regulacion/juridico/cnbv/CircularUnicadeBancos.pdf
+2. Informe Integrado Banamex 2024: https://www.banamex.com/resources/pdf/es/personas/compromiso-social/informes-transparencia/Informe-Integrado-Banamex-2024.pdf
 
-Nota: la LIC y la CUB son archivos muy grandes; la ingesta tarda más y conviene subir `RAG_TOP_K` o filtrar por fuente.
+Nota: la LIC es muy grande (321 páginas, unos 1,170 de los ~1,570 trozos del índice): la ingesta tarda más y conviene `RAG_TOP_K=10`. La CUB completa sería aún mayor.
 
 ## Cómo re-ingestar
 `python src/ingest_governance.py --reset`
